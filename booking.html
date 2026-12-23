@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Share a few details about your event. This demonstration form shows the intended booking experience; connect it to a database or backend to receive real submissions.">
+  <title>Booking & Registration | EVENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="booking.html">
+  <div id="site-header"></div>
+  <main><section class="page-hero" style="--hero-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2000&q=90')">
+      <div class="hero-shade"></div><div class="hero-content"><span class="eyebrow light">LET’S BEGIN</span><h1>Tell us what you’re<br><em>planning.</em></h1><p>Share a few details about your event. This demonstration form shows the intended booking experience; connect it to a database or backend to receive real submissions.</p></div>
+    </section>
+<section class="form-section section"><div class="form-intro"><span class="eyebrow">EVENT ENQUIRY</span><h2>Every great event starts <em>with a conversation.</em></h2><p>Tell us the essentials and our team can use them as a starting point for a planning discussion. The more you share, the better we can understand your vision.</p><div class="contact-note"><b>Prefer to talk?</b><p>Reach us through the contact page and include your preferred way to connect.</p><a class="text-link" href="contact.html">Contact EVENTORA ↗</a></div></div>
+<form class="site-form demo-form"><div class="form-row"><label>Full name<input required name="name" placeholder="Your name"></label><label>Email address<input required type="email" name="email" placeholder="you@example.com"></label></div><div class="form-row"><label>Phone number<input name="phone" placeholder="+92 3XX XXXXXXX"></label><label>Event type<select required name="type"><option value="">Choose event type</option><option>Wedding / Engagement</option><option>Birthday / Private celebration</option><option>Corporate / University</option><option>Destination event</option><option>Other</option></select></label></div><div class="form-row"><label>Preferred event date<input type="date" name="date"></label><label>Estimated guests<input type="number" min="1" name="guests" placeholder="e.g. 150"></label></div><label>Preferred location<input name="location" placeholder="City or venue preference"></label><label>Tell us about your vision<textarea rows="5" name="message" placeholder="Share your ideas, requirements, style or questions..."></textarea></label><button class="button" type="submit">Submit event enquiry</button><p class="form-feedback" aria-live="polite"></p><small>Demo only: no information is sent or stored by this static website.</small></form></section>
+</main>
+  <div id="site-footer"></div>
+</body>
+</html>
